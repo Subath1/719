@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Landing Screen -->
+    <div class="screen" id="landingScreen">
+        <div class="content">
+            <h1 class="main-title">Hey Beautiful ❤️</h1>
+            <p class="subtitle">I made something for you… but choose carefully 😌</p>
+
+            <div class="buttons-container">
+                <button class="choice-btn" onclick="showMessage()">
+                    <span class="emoji">💕</span>
+                    <span class="text">Do you love me?</span>
+                </button>
+                <button class="choice-btn" onclick="showMessage()">
+                    <span class="emoji">😘</span>
+                    <span class="text">Do you miss me?</span>
+                </button>
+                <button class="choice-btn" onclick="showMessage()">
+                    <span class="emoji">😍</span>
+                    <span class="text">Am I your favorite person?</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Teasing Message Screen -->
+    <div class="screen hidden" id="teasingScreen">
+        <div class="content">
+            <h2 class="teasing-text">Really??😏</h2>
+        </div>
+    </div>
+
+    <!-- Final Message Screen -->
+    <div class="screen hidden" id="finalScreen">
+        <div class="content final-content">
+            <div class="message-container">
+                <div class="message-box">
+                    <p class="message-line">No matter what you choose…</p>
+                    <p class="message-line highlight">I will always choose you.</p>
+                    <p class="message-line">You already became the favorite person in this world ❤️.</p>
+                    <p class="message-line">I don't need anything in return.</p>
+                    <p class="message-line">Whether you love me or not…</p>
+                    <p class="message-line highlight">My heart already chose you. 💕</p>
+                    <p class="message-line spacing">Maybe I've been a little annoying in your life 😅</p>
+                    <p class="message-line">But even if I can't always be in your reality…</p>
+                    <p class="message-line highlight">In my fantasy, I'm always beside you 🥹❤️.</p>
+                    <p class="message-line final-line">I will love you until my last breath.Happy Valentine's Day Sudu
+                        😚💕</p>
+                </div>
+
+                <div class="image-container">
+                    <img src="couple.jpg" alt="Us" class="couple-image">
+                </div>
+            </div>
+
+            <div class="signature">Forever yours Chootiya 💌</div>
+        </div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="bgMusic" loop>
+        <source src="romantic-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
